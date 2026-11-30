@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: exam_java
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: validate
+
+springdoc:
+  api-docs:
+    enabled: false
+  swagger-ui:
+    enabled: false
